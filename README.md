@@ -343,16 +343,6 @@ The SQLite database (`users.db`) is created automatically on first run with all 
 
 ---
 
-## 👥 Contributors
-
-| Name | Role |
-|---|---|
-| **Nitya** | Project Lead — Backend, ML Model, Database Design |
-| **Team Members** | Frontend, UI/UX, Testing |
-
-> This project was developed as part of the **B.Tech Data Science Smart Group Project (SGP)**.
-
----
 
 ## 📄 License
 
